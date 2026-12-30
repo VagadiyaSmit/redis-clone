@@ -25,4 +25,4 @@ test('replay and half-written tail', () => {
     run(['DEL', 'n']);
     assert.ok(fs.readFileSync(file, 'utf8').endsWith(enc(['DEL', 'n'])));
     fs.rmSync(file);
-}).listen(6380,'127.0.0.1',() => console.log('listening on 6380'));
+});

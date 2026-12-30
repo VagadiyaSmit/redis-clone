@@ -21,4 +21,4 @@ net.createServer((socket) => {
         }
     });
     socket.on('error', () => socket.destroy());
-}).listen(6380, () => console.log('listening on 6380'));
+}).listen(6380,'127.0.0.1',() => console.log('listening on 6380'));
